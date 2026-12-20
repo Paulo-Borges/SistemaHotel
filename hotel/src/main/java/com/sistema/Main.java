@@ -10,8 +10,17 @@ public class Main {
 
 
         while (parar) {
-           System.out.println('1'); 
-           parar = false;
+           System.out.println("=========================="); 
+           System.out.println("     SISTEMA DE HOTEL     "); 
+           System.out.println("==========================");
+           
+           System.out.println("[1] - Cadastrar Quarto"); 
+           System.out.println("[2] - Listar Quarto"); 
+           System.out.println("[3] - Reservar Quarto"); 
+           System.out.println("[4] - Cancelar Quarto"); 
+           System.out.println("[0] - Sair"); 
+           
+           
         }
         
     }
