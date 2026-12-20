@@ -19,8 +19,18 @@ public class Main {
            System.out.println("[3] - Reservar Quarto"); 
            System.out.println("[4] - Cancelar Quarto"); 
            System.out.println("[0] - Sair"); 
+
+           int opcao = scanner.nextInt();
+
+           switch (opcao) {
+            case 0:
+                System.out.println("Programa Finalizado..."); 
+                parar = false;
+                break;
            
+           }
            
+
         }
         
     }
