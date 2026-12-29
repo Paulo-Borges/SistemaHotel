@@ -6,6 +6,12 @@ public class Hotel {
     ArrayList<Quarto> quartos = new ArrayList<>();
 
     public void adicionarQuarto(Quarto quarto) {
+        for (int i = 0; i < quartos.size(); i++) {
+            if (quartos.get(i).getNumero() == quarto.getNumero()) {
+                System.out.println("Quarto já cadastrado!");
+                return;
+            }
+        }
         quartos.add(quarto);
     }
 
@@ -51,7 +57,7 @@ public class Hotel {
                 System.out.println("Quarto não estava reservado");
             } else {
                 quartos.get(i).setDisponibilidade(true);
-                System.out.println("Quarto indisponivel!");
+                System.out.println("Reserva cancelada!");
             }
             return;
           }

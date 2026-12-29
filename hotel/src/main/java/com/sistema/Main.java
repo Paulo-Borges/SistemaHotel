@@ -3,6 +3,14 @@ package com.sistema;
 import java.util.Scanner;
 
 public class Main {
+    private static int lerNumero(Scanner scanner) {
+        while (!scanner.hasNextInt()) {
+            scanner.next();
+            System.out.println("Entrada invalida! Digite um numero: ");
+        }
+        return scanner.nextInt();
+    }
+
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
@@ -22,19 +30,19 @@ public class Main {
            System.out.println("[4] - Cancelar Quarto"); 
            System.out.println("[0] - Sair"); 
 
-           int opcao = scanner.nextInt();
+           int opcao = lerNumero(scanner);
 
            switch (opcao) {
             case 1:
                 System.out.println("Digite o Número do quarto: "); 
-                numero = scanner.nextInt();
+                numero = lerNumero(scanner);
 
                 System.out.println("Escolha o tipo do quarto: ");
                 System.out.println("[1] - simples"); 
                 System.out.println("[2] - Duplo"); 
                 System.out.println("[3] - luxo"); 
                 
-                int tipoOpcao = scanner.nextInt();
+                int tipoOpcao = lerNumero(scanner);
                 String tipo = "";
 
                 if(tipoOpcao == 1) {
@@ -58,15 +66,15 @@ public class Main {
                 break;
                  case 3:
                     System.out.println("Digite o numero do quarto ");
-                    numero = scanner.nextInt();
+                    numero = lerNumero(scanner);
 
                     hotel.reservarQuarto(numero);
                 break;
                 case 4:
                     System.out.println("Digite o numero do quarto ");
-                    numero = scanner.nextInt();
+                    numero = lerNumero(scanner);
 
-                    hotel.reservarQuarto(numero);
+                    hotel.cancelarReserva(numero);
                 break;
             case 0:
                 System.out.println("Programa Finalizado..."); 
